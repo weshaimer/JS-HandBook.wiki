@@ -5,6 +5,7 @@ Road map:
 Stage 1 
 1)  Uploading of data from the site https://developer.mozilla.org/en-US/  and putting the data in a readable form in the format of the Excel table. 
 2)  Translation of data into graphic representation in the form of bands of different colors.
+
 Step 2
 1)  Creation of the site concept in the graphic editor Figma.
 
